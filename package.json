@@ -27,7 +27,7 @@
   "devDependencies": {
     "@types/node": "26.6.6",
     "@vitejs/plugin-vue": "6.0.11",
-    "electron": "45.3.2",
+    "electron": "45.4.1",
     "electron-builder": "26.18.0",
     "electron-debug": "5.0.0",
     "electron-icon-builder": "2.0.1",
@@ -37,7 +37,7 @@
     "vite": "8.3.8",
     "vite-plugin-electron": "1.2.0",
     "vite-plugin-electron-renderer": "1.0.0",
-    "vue": "3.5.45",
+    "vue": "3.5.46",
     "vue-tsc": "3.3.14",
     "electron-builder-squirrel-windows": "26.18.0"
   },
