@@ -6,7 +6,7 @@
   "main": "./dist-electron/index.js",
   "scripts": {
     "test": "pnpm run lint",
-    "prepare": "rm -rf node_modules/electron/dist && node node_modules/electron/install.js",
+    "prepare": "install-electron",
     "dev": "vite",
     "build:app": "pnpm prepare && vue-tsc && vite build",
     "build": "pnpm run build:app && electron-builder --config electron-builder.config.cjs",
